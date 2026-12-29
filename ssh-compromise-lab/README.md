@@ -26,7 +26,7 @@ sudo cat /root/.ssh/authorized_keys = показал что ключ был по
 - Скомпрометированная учётка: victim
 - Бэкдор-ключ: ED25519 SHA256:Ouf0nz…
 - Вредоносная команда: find . -exec /bin/sh
-- 127.0.0.1 (да да, знаю, это я)
+- 127.0.0.1
 
 ## 5. Impact / Severity
 Атакующий получил доступ к правам root + подмена ssh-ключа. **Severity: Critical.**
